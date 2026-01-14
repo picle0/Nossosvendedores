@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atendimento Profissional</title>
+
+<!-- FAVICON (LOGO NA ABA DO NAVEGADOR) -->
+<link rel="icon" type="image/png" href="logo pr.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b0b0b;
+  --card:#141414;
+  --gold:#d6b37c;
+  --white:#ffffff;
+  --gray:#b5b5b5;
+  --whats:#25d366;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--white);
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  padding:20px 40px;
+  z-index:1000;
+  background:rgba(11,11,11,.85);
+  backdrop-filter:blur(10px);
+}
+
+/* LOGO */
+header img{
+  height:190px;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:260px 20px 60px;
+}
+
+.hero h1{
+  font-size:2.6rem;
+  color:var(--gold);
+}
+
+.hero p{
+  max-width:700px;
+  margin:20px auto 40px;
+  color:var(--gray);
+  font-size:1.1rem;
+}
+
+/* TEAM */
+.team{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+  max-width:1200px;
+  margin:0 auto 80px;
+  padding:0 20px;
+}
+
+/* ANIMAÇÃO DOS CARDS */
+@keyframes subir {
+  from{
+    opacity:0;
+    transform:translateY(50px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.card{
+  background:var(--card);
+  border-radius:18px;
+  padding:25px;
+  text-align:center;
+  transition:.4s;
+  animation:subir .8s ease forwards;
+  opacity:0;
+}
+
+/* delay individual */
+.card:nth-child(1){ animation-delay:.2s; }
+.card:nth-child(2){ animation-delay:.4s; }
+.card:nth-child(3){ animation-delay:.6s; }
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(0,0,0,.6);
+}
+
+.card img{
+  width:130px;
+  height:130px;
+  object-fit:cover;
+  border-radius:50%;
+  border:3px solid var(--gold);
+  margin-bottom:15px;
+}
+
+.card h3{
+  color:var(--gold);
+  margin-bottom:8px;
+}
+
+.card p{
+  color:var(--gray);
+  margin-bottom:18px;
+  font-size:.95rem;
+}
+
+/* BOTÃO WHATSAPP */
+.whats{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  background:var(--whats);
+  color:#fff;
+  text-decoration:none;
+  padding:12px 22px;
+  border-radius:40px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.whats:hover{
+  transform:scale(1.05);
+  box-shadow:0 10px 25px rgba(37,211,102,.5);
+}
+
+/* MAPA */
+.map{
+  max-width:1200px;
+  margin:0 auto 80px;
+  padding:0 20px;
+}
+
+.map h2{
+  text-align:center;
+  color:var(--gold);
+  margin-bottom:20px;
+}
+
+.map iframe{
+  width:100%;
+  height:380px;
+  border-radius:20px;
+  border:none;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  border-top:1px solid #222;
+  color:#777;
+}
+
+/* BOTÃO FLUTUANTE */
+.floating-whats{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:var(--whats);
+  width:65px;
+  height:65px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 10px 25px rgba(0,0,0,.5);
+  z-index:1000;
+  transition:.3s;
+}
+
+.floating-whats img{
+  width:35px;
+}
+
+.floating-whats:hover{
+  transform:scale(1.1);
+}
+
+/* RESPONSIVO */
+@media(max-width:600px){
+  header img{
+    height:130px;
+  }
+
+  .hero{
+    padding-top:210px;
+  }
+
+  .hero h1{
+    font-size:2rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo pr.png" alt="Logo">
+</header>
+
+<section class="hero">
+  <h1>Fale com Nossa Equipe</h1>
+  <p>Atendimento rápido, profissional e direto pelo WhatsApp. Escolha com quem deseja falar.</p>
+</section>
+
+<section class="team">
+
+  <div class="card">
+    <img src="CAIO.png" alt="Caio">
+    <h3>Caio</h3>
+    <p>Vendedor</p>
+    <a class="whats" href="https://wa.me/554499553046" target="_blank">💬 WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <img src="CLAUDEMIR.jpg" alt="Claudemir">
+    <h3>Claudemir</h3>
+    <p>Vendedor</p>
+    <a class="whats" href="https://wa.me/554499694283" target="_blank">💬 WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <img src="RAFA.jpg" alt="Rafael">
+    <h3>Rafael</h3>
+    <p>Vendedor</p>
+    <a class="whats" href="https://wa.me/554491665872" target="_blank">💬 WhatsApp</a>
+  </div>
+
+</section>
+
+<section class="map">
+  <h2>Nossa Localização</h2>
+  <iframe src="https://www.google.com/maps?q=Harrison+José+Borges+1580&output=embed"></iframe>
+</section>
+
+<footer>
+  © 2026 • Atendimento Profissional
+</footer>
+
+<a class="floating-whats" href="https://wa.me/554491624769" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+</a>
+
+</body>
+</html>
